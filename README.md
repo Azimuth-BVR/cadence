@@ -1,12 +1,16 @@
-# Cadence — Releases & Mises à jour publiques
+# Cadence — Releases & Mises à jour automatiques
 
-Dépôt officiel des versions et mises à jour automatiques de **Cadence** (iPhone iOS, Android et Windows).
+Dépôt officiel des versions et mises à jour automatiques de **Cadence** (Windows, Android et iPhone).
 
-## Téléchargements (Dernière version : v1.8.1)
+## Mises à jour automatiques (sans repasser sur GitHub)
 
-- **iPhone (iOS 16+)** : [`Cadence.ipa`](https://github.com/Azimuth-BVR/cadence/releases/latest/download/Cadence.ipa)
-  - **Source SideStore / AltStore** : `https://raw.githubusercontent.com/Azimuth-BVR/cadence/main/apps.json`
-- **Android** : [`Cadence.apk`](https://github.com/Azimuth-BVR/cadence/releases/latest/download/Cadence.apk)
+- **Manifeste universel** : `https://raw.githubusercontent.com/Azimuth-BVR/cadence/main/update.json`
+- **Source SideStore / AltStore (iPhone)** : `https://raw.githubusercontent.com/Azimuth-BVR/cadence/main/apps.json`
+
+## Téléchargements directs (Dernière version : v1.8.2)
+
 - **Windows** : [`Cadence-Windows.exe`](https://github.com/Azimuth-BVR/cadence/releases/latest/download/Cadence-Windows.exe)
+- **Android** : [`Cadence.apk`](https://github.com/Azimuth-BVR/cadence/releases/latest/download/Cadence.apk)
+- **iPhone (iOS 16+)** : [`Cadence.ipa`](https://github.com/Azimuth-BVR/cadence/releases/latest/download/Cadence.ipa)
 
 Toutes les versions sont disponibles dans [GitHub Releases](https://github.com/Azimuth-BVR/cadence/releases).

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "version": "1.8.2",
+  "tag": "v1.8.2",
+  "build_sha": "7676572",
+  "published_at": "2026-12-07T08:14:44Z",
+  "notes": "Cadence v1.8.2 — Mises à jour automatiques (Windows, Android, iPhone) et mode Jam P2P par Internet.",
+  "windows": {
+    "url": "https://github.com/Azimuth-BVR/cadence/releases/download/v1.8.2/Cadence-Windows.exe",
+    "size": 7968768,
+    "sha256": "68e89af79d619edd6ccd0b753ad9afaf810e78040c50a07777cf3075fecf45ea"
+  },
+  "ios": {
+    "url": "https://github.com/Azimuth-BVR/cadence/releases/download/v1.8.2/Cadence.ipa",
+    "size": 1357927,
+    "sha256": "48f46d4d10e2b519a4ebe21ef6a41a2e85f5806bfaaa626136ec27ab1c8a461d",
+    "build_version": "13",
+    "sidestore_source_url": "https://raw.githubusercontent.com/Azimuth-BVR/cadence/main/apps.json"
+  }
+}
