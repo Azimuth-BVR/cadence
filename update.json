@@ -1,26 +1,19 @@
 {
   "schema_version": 1,
-  "version": "1.9.1",
-  "tag": "v1.9.1",
-  "build_sha": "acad384",
-  "published_at": "2026-12-07T14:31:44Z",
-  "notes": "Cadence v1.9.1 — Mises à jour automatiques (Windows, Android, iPhone) et mode Jam P2P par Internet.",
+  "version": "2.0.0",
+  "tag": "v2.0.0",
+  "build_sha": "f764015",
+  "published_at": "2026-12-07T15:08:15Z",
+  "notes": "Cadence v2.0.0 — Mises à jour automatiques (Windows, Android, iPhone) et mode Jam P2P par Internet.",
   "windows": {
-    "url": "https://github.com/Azimuth-BVR/cadence/releases/download/v1.9.1/Cadence-Windows.exe",
-    "size": 8176128,
-    "sha256": "5d52fb5446cd7922348b66245110762b87b30001980ffb8010f5f0d28dacc783"
+    "url": "https://github.com/Azimuth-BVR/cadence/releases/download/v2.0.0/Cadence-Windows.exe",
+    "size": 8285184,
+    "sha256": "a0e7fc08447324088612fa30a3396f5c8d108b6b6abc4e805b2d2707c2b87d39"
   },
   "android": {
-    "url": "https://github.com/Azimuth-BVR/cadence/releases/download/v1.9.1/Cadence.apk",
-    "size": 4044825,
-    "sha256": "59a2d8462f7374fe399869822f6a1554b36d8c663ce2a7938aba5bea9e292eb0",
-    "version_code": 23
-  },
-  "ios": {
-    "url": "https://github.com/Azimuth-BVR/cadence/releases/download/v1.9.1/Cadence.ipa",
-    "size": 1668280,
-    "sha256": "dcf33850a91ca161cc10dbac8c7acde372e3b53e72af99e00a172c93ab671264",
-    "build_version": "16",
-    "sidestore_source_url": "https://raw.githubusercontent.com/Azimuth-BVR/cadence/main/apps.json"
+    "url": "https://github.com/Azimuth-BVR/cadence/releases/download/v2.0.0/Cadence.apk",
+    "size": 4084341,
+    "sha256": "5878fd6c68de7fd7034f82f422c7893a2b90dc0f20dc21e9e800d2b3f0970ee1",
+    "version_code": 24
   }
 }
