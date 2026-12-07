@@ -1,0 +1,37 @@
+{
+  "name": "Cadence",
+  "identifier": "com.cadence.source",
+  "subtitle": "Mises à jour automatiques de Cadence pour SideStore & AltStore",
+  "description": "Source officielle Cadence (musique, AutoMix DJ, Jam synchronisé, Découvertes).",
+  "tintColor": "#121216",
+  "apps": [
+    {
+      "name": "Cadence",
+      "bundleIdentifier": "com.cadence.ios",
+      "developerName": "Azimuth-BVR",
+      "subtitle": "Lecteur audio haute fidélité, AutoMix DJ & Jam synchronisé",
+      "localizedDescription": "Cadence 1.8.0 — Fond adaptatif Apple Music, AutoMix DJ synchronisé, playlist Découvertes, Jam par QR Code et lecture en arrière-plan.",
+      "iconURL": "https://raw.githubusercontent.com/Azimuth-BVR/cadence/main/AppIcon-1024.png",
+      "tintColor": "#121216",
+      "category": "music",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-07T07:17:58Z",
+          "localizedDescription": "Version 1.8.0 publiée automatiquement via GitHub Releases.",
+          "downloadURL": "https://github.com/Azimuth-BVR/cadence/releases/download/v1.8.0/Cadence.ipa",
+          "size": 1248204,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scanner les QR codes Jam et Sync PC",
+          "NSLocalNetworkUsageDescription": "Synchronisation PC et sessions Jam sur le réseau local"
+        }
+      }
+    }
+  ],
+  "news": []
+}
