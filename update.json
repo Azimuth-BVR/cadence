@@ -3,7 +3,7 @@
   "version": "1.9.0",
   "tag": "v1.9.0",
   "build_sha": "5c02a64",
-  "published_at": "2026-12-07T14:05:29Z",
+  "published_at": "2026-12-07T14:22:55Z",
   "notes": "Cadence v1.9.0 — Mises à jour automatiques (Windows, Android, iPhone) et mode Jam P2P par Internet.",
   "windows": {
     "url": "https://github.com/Azimuth-BVR/cadence/releases/download/v1.9.0/Cadence-Windows.exe",
