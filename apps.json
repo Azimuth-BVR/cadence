@@ -10,11 +10,21 @@
       "bundleIdentifier": "com.cadence.ios",
       "developerName": "Azimuth-BVR",
       "subtitle": "Lecteur audio haute fidélité, AutoMix DJ & Jam P2P",
-      "localizedDescription": "Cadence 2.1.1 — Mises à jour automatiques, Jam P2P par Internet, AutoMix DJ synchronisé, Découvertes et lecture en arrière-plan.",
+      "localizedDescription": "Cadence 2.2.0 — Mises à jour automatiques, Jam P2P par Internet, AutoMix DJ synchronisé, Découvertes et lecture en arrière-plan.",
       "iconURL": "https://raw.githubusercontent.com/Azimuth-BVR/cadence/main/AppIcon-1024.png",
       "tintColor": "#121216",
       "category": "music",
       "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "20",
+          "date": "2026-12-08T13:50:20Z",
+          "localizedDescription": "Cadence v2.2.0 — Mises à jour automatiques (Windows, Android, iPhone) et mode Jam P2P par Internet.",
+          "downloadURL": "https://github.com/Azimuth-BVR/cadence/releases/download/v2.2.0/Cadence.ipa",
+          "size": 8316482,
+          "sha256": "ec3dca46430e8dea57a113aa43083e822a6df378addb33cf0b44cf3ca480e1e2",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.1.1",
           "buildVersion": "19",
