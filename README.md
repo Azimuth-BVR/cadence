@@ -7,7 +7,7 @@ Dépôt officiel des versions et mises à jour automatiques de **Cadence** (Wind
 - **Manifeste universel** : `https://raw.githubusercontent.com/Azimuth-BVR/cadence/main/update.json`
 - **Source SideStore / AltStore (iPhone)** : `https://raw.githubusercontent.com/Azimuth-BVR/cadence/main/apps.json`
 
-## Téléchargements directs (Dernière version : v2.2.0)
+## Téléchargements directs (Dernière version : v2.3.0)
 
 - **Windows** : [`Cadence-Windows.exe`](https://github.com/Azimuth-BVR/cadence/releases/latest/download/Cadence-Windows.exe)
 - **Android** : [`Cadence.apk`](https://github.com/Azimuth-BVR/cadence/releases/latest/download/Cadence.apk)
